@@ -4,3 +4,5 @@ idna==3.11
 pyTelegramBotAPI==4.32.0
 requests==2.33.1
 urllib3==2.6.3
+pyTelegramBotAPI
+flask
